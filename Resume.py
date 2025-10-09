@@ -1,4 +1,4 @@
- import streamlit as st
+  import streamlit as st
 
      st.title("MUHAMMAD NUR IMAN SYAFIQ BIN SUBRI'S RESUME")
      st.header("Contact Information")
